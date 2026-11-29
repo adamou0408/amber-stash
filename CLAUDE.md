@@ -64,3 +64,16 @@ make shell                                         # 進 container
 docker exec amber-stash-dev npx tsc --noEmit       # typecheck
 docker exec amber-stash-dev npx expo install --check  # SDK 套件版本健檢
 ```
+
+## 飛輪銜接（由 adamou0408/bdinfo 主工作階段管理）
+
+- 產品：收納 App；產品線：AI 應用（見 bdinfo `docs/portfolio-overview.md`）
+- 規則來源：bdinfo `docs/flywheel/GOAL.md`、`docs/flywheel/new-project.md`。和本檔衝突時，以本 repo 自己的規則為準，並回報主工作階段。
+- Adam 要做的事：寫在 bdinfo `docs/OWNER-TODO.md`，本 repo 不另開清單。
+- 網址、金鑰名稱、費用：登記在 bdinfo `docs/flywheel/resources.md`（只記名稱，不記值）。
+- 工作方式：由主工作階段開子工作階段處理，分支 `claude/<主題>`；完成寫 `docs/handoff/<主題>.md`，並用 send_message 回報開出你的主工作階段。
+- 合併：合併前問 Adam（Adam 可在 bdinfo OWNER-TODO 個別授權 AI 自行合併）。
+- 部署：原型（Expo App，未上架）
+- 健康檢查：無
+- 對外：只寫 Adam、詔雲科技 / aixmoment；不寫客戶、機關、競品、Adam 任職公司名稱；示範資料一律虛構；`.env` 與金鑰不進版控。
+- 回覆 Adam 用繁體中文，需要決定的事用選擇題（最多 4 題，建議放第一個）。
